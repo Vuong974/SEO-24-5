@@ -1,0 +1,5 @@
+﻿"URL","LastCrawl","Priority","Cause","Solution"
+"https://knacert.com.vn/service-sitemap2.xml","","Low","File sitemap XML khong can duoc index; thuong co X-Robots-Tag noindex.","Khong can index sitemap. Chi can dam bao sitemap index sach va chi chua URL chuan 200/canonical self."
+"https://knacert.com.vn/category-sitemap.xml","","Low","File sitemap XML khong can duoc index; thuong co X-Robots-Tag noindex.","Khong can index sitemap. Chi can dam bao sitemap index sach va chi chua URL chuan 200/canonical self."
+"https://knacert.com.vn/post-sitemap2.xml","","Low","File sitemap XML khong can duoc index; thuong co X-Robots-Tag noindex.","Khong can index sitemap. Chi can dam bao sitemap index sach va chi chua URL chuan 200/canonical self."
+"https://knacert.com.vn/post-sitemap7.xml","","Low","File sitemap XML khong can duoc index; thuong co X-Robots-Tag noindex.","Khong can index sitemap. Chi can dam bao sitemap index sach va chi chua URL chuan 200/canonical self."

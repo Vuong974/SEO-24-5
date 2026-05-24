@@ -1,0 +1,5 @@
+﻿"URL","LastCrawl","Priority","Cause","Solution"
+"https://knacert.com.vn/storage/chong-sai-loi-poka-yoke-2.jpg","","Medium","URL anh/media bi crawl; mot so anh hong dang redirect ve homepage, Google khong index nhu trang noi dung.","Neu anh con dung: tra 200 dung Content-Type image/*; neu mat: tra 404/410. Khong redirect media ve trang chu. Xoa media khoi sitemap HTML."
+"https://knacert.com.vn/wp-json/pum/v1","","Low","URL ky thuat WordPress/plugin bi crawl, khong phai trang noi dung.","Giu noindex/chan crawl neu phu hop. Khong internal link cong khai toi thu muc plugin/API. Khong dua vao sitemap."
+"https://knacert.com.vn/wp-content/uploads/2025/12/SaoKeTK_11102025_09122025.pdf","","Low","File PDF duoc crawl nhung khong phai trang HTML uu tien index.","Neu can index PDF thi giu 200 va internal link ro; neu khong can thi noindex header hoac xoa khoi sitemap."
+"https://knacert.com.vn/wp-content/plugins/popup-maker/","","Low","URL ky thuat WordPress/plugin bi crawl, khong phai trang noi dung.","Giu noindex/chan crawl neu phu hop. Khong internal link cong khai toi thu muc plugin/API. Khong dua vao sitemap."
